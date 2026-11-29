@@ -30,6 +30,7 @@ int main(){
     	case 2:
     		cout << "Your choice is Pilau. will be ready in 15 minutes. Thank you.";
     		break;
+		// Display the order confirmation for Chicken Kienyeji.
     	case 3:
     		cout << "Your choice is Chicken kienyeji. will be ready in 15 minutes. Thank you";
     		break;
