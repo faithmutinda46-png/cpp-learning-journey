@@ -38,6 +38,7 @@ int main(){
     	case 4:
     		cout << "Your choice is Beef. will be ready in 10 minutes. Thank you";
     		break;
+		// Display the order confirmation for Burger.
     	case 5:
     		cout << "Your choice is Burger. will be ready in 5 minutes. Thank you";
     		break;
