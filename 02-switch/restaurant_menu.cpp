@@ -42,6 +42,7 @@ int main(){
     	case 5:
     		cout << "Your choice is Burger. will be ready in 5 minutes. Thank you";
     		break;
+		// Display the order confirmation for Pizza.
     	case 6:
     		cout << "Your choice is Pizza. will be ready in 5 minutes. Thank you";
     		break;
