@@ -6,6 +6,7 @@ int findMaximum(int firstNumber, int secondNumber, int thirdNumber){
 	// Check if the first number is greater than the other two.
 		if (firstNumber > secondNumber && firstNumber > thirdNumber){
 	return firstNumber;
+	// Check if the second number is greater than the other two.
 	}else if (secondNumber > firstNumber && secondNumber > thirdNumber){
 	return secondNumber;
 	}else{
