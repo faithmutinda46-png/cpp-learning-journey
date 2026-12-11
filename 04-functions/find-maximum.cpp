@@ -3,6 +3,7 @@ using namespace std;
 
 // Create a function to find the largest of three numbers.
 int findMaximum(int firstNumber, int secondNumber, int thirdNumber){
+	// Check if the first number is greater than the other two.
 		if (firstNumber >= secondNumber && firstNumber >= thirdNumber){
 	return firstNumber;
 	}else if (secondNumber >= firstNumber && secondNumber >= thirdNumber){
