@@ -10,6 +10,7 @@ int findMaximum(int firstNumber, int secondNumber, int thirdNumber){
 	}else if (secondNumber >= firstNumber && secondNumber >= thirdNumber){
 	return secondNumber;
 	}else{
+	// If neither the first nor second number is the largest, return the third.
 		return thirdNumber;
 	}
 }
