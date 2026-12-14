@@ -16,7 +16,7 @@ int findMaximum(int firstNumber, int secondNumber, int thirdNumber){
 }
 
 int main(){
-	
+	// Declare variables to store the three numbers.
 	int firstNumber = 0;
 	int secondNumber = 0;
 	int thirdNumber = 0;
