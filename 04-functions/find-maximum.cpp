@@ -20,7 +20,8 @@ int main(){
 	int firstNumber = 0;
 	int secondNumber = 0;
 	int thirdNumber = 0;
-	
+
+	// Ask the user to enter three numbers.
 	cout << "Enter first number : ";
 	cin >> firstNumber;
 	cout << "Enter second number : ";
