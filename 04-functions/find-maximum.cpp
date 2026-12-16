@@ -28,7 +28,8 @@ int main(){
 	cin >> secondNumber;
 	cout << "Enter third number : ";
 	cin >> thirdNumber;
-	
+
+	// Call the function and display the largest number.
 	cout <<" The largest number is : " << findMaximum(firstNumber, secondNumber, thirdNumber);
 		
 	return 0;
