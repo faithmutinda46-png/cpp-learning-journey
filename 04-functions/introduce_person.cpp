@@ -8,6 +8,7 @@ void introduce(string name,int age){
 	cout << "Hello " << name << " ,You are " << age << " years old.";
 	
 }
+ // Call the introduce function and pass a name and age as arguments.
 int main(){
 	introduce("Faith",25);
 	return 0;
