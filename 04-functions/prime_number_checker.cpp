@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 
+// Create a function to check whether a number is prime.
 bool isPrime(int number){
 	if(number < 2){
 		return false;
