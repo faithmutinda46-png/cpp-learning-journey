@@ -7,7 +7,7 @@ bool isPrime(int number){
 	if(number < 2){
 		return false;
 	}
-	
+	// Check whether the number is divisible by any number from 2 up to number - 1.
 	for(int i = 2; i < number; i++){
 		if(number % i == 0 ){
 			return false;
