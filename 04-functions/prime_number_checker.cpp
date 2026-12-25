@@ -14,6 +14,7 @@ bool isPrime(int number){
 			return false;
 		}
 	}
+	    // If no divisor is found, the number is prime.
 	return true;
 }
 
