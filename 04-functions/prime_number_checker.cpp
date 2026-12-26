@@ -21,6 +21,7 @@ bool isPrime(int number){
 
 int main(){
 	int number = 0;
+     // Ask the user to enter a number.
 	
 	cout << "Enter a number : ";
 	cin >> number;
