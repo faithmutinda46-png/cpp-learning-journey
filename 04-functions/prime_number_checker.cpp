@@ -21,11 +21,13 @@ bool isPrime(int number){
 
 int main(){
 	int number = 0;
-     // Ask the user to enter a number.
+
 	
+     // Ask the user to enter a number.
 	cout << "Enter a number : ";
 	cin >> number;
-	
+
+	// Call the function and display whether the number is prime.
 	if(isPrime(number)){
 		cout << number << " is a prime number.";
 	}else{
