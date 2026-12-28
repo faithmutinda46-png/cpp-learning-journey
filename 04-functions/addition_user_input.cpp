@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 
+// Create a function that accepts two numbers and returns their sum.
 int add(int firstNumber,int secondNumber){
 	return firstNumber + secondNumber;
 	
