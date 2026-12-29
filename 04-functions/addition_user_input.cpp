@@ -8,6 +8,7 @@ int add(int firstNumber,int secondNumber){
 }
 int main(){
 
+// Declare variables to store the two numbers.
 int firstNumber = 0;
 int secondNumber = 0;
 
