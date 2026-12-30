@@ -12,6 +12,7 @@ int main(){
 int firstNumber = 0;
 int secondNumber = 0;
 
+// Ask the user to enter the first number.
 cout << "Enter first number: ";
 cin >> firstNumber;
 cout << "Enter second number: ";
