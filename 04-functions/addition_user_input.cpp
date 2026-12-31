@@ -17,7 +17,7 @@ cout << "Enter first number: ";
 cin >> firstNumber;
 cout << "Enter second number: ";
 cin >> secondNumber;
-
+// Call the add function and display the sum.
 cout <<"Sum of the numbers is : " << add(firstNumber,secondNumber);
 return 0;
 }
