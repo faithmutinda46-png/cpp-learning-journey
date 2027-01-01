@@ -3,6 +3,8 @@
 using namespace std;
 
 //create a function
+
+// Add the two numbers and return the result.
 int addition(int firstNumber, int secondNumber){
 	return firstNumber + secondNumber;
 }
